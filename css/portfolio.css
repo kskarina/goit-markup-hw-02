@@ -1,15 +1,11 @@
 .portfolio-title {
-    letter-spacing: 0.02em;
+    text-align: center;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 1.11;
+    color: #2E2F42;
 }
 
 .portfolio-name {
-    font-weight: 500;
-    font-size: 20px;
-    line-height: 1.2;
-    letter-spacing: 0.02em;
-}
-
-.portfolio-type {
-    line-height: 1.5;
-    letter-spacing: 0.02em;
+    color: #2E2F42;
 }
