@@ -4,8 +4,20 @@
     font-weight: 700;
     line-height: 1.11;
     color: #2E2F42;
+    letter-spacing: 0.02em;
 }
 
 .portfolio-name {
     color: #2E2F42;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 1.2;
+    letter-spacing: 0.02em;
+}
+
+.portfolio-type {
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    font-weight: 400;
 }
