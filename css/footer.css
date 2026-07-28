@@ -1,0 +1,19 @@
+#footer {
+    background-color: #2e2f42;
+
+}
+
+#footer .logo {
+    color: #ffffff;
+    display: inline-block;
+    margin-bottom: 16px;
+}
+
+#footer p {
+    color: #f4f4fd;
+
+}
+
+#footer .logo span {
+    color: #4d5ae5;
+}

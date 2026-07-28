@@ -1,0 +1,26 @@
+#portfolio {
+    padding: 32px 16px;
+    max-width: 1128px;
+    margin: 0 auto;
+}
+
+#portfolio h2 {
+    text-align: center;
+    color: #2e2f42;
+    font-size: 36px;
+    line-height: 1.11;
+    margin-bottom: 32px;
+}
+
+#portfolio li {
+    margin-bottom: 48px;
+}
+
+#portfolio img {
+    margin-bottom: 24px;
+}
+
+#portfolio h3 {
+    color: #2e2f42;
+    margin-bottom: 8px;
+}
