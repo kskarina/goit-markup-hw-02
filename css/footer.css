@@ -1,19 +1,18 @@
-#footer {
-    background-color: #2e2f42;
-
+.footer-logo {
+    line-height: 1.33;
 }
 
-#footer .logo {
-    color: #ffffff;
-    display: inline-block;
-    margin-bottom: 16px;
+.footer-logo span {
+    color: #4D5AE5;
 }
 
-#footer p {
-    color: #f4f4fd;
-
+.footer-logo {
+    color: #F4F4FD;
 }
 
-#footer .logo span {
-    color: #4d5ae5;
+.footer-text {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
 }
